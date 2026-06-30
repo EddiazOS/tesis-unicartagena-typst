@@ -1,0 +1,15 @@
+# Archivos compilados de Typst
+*.pdf
+*.aux
+
+# Archivos temporales
+*.tmp
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+*.swp
